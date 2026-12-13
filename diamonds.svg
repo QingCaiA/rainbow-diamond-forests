@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="325" viewBox="0 0 1000 325" role="img" aria-labelledby="title desc">
+<title id="title">The two bridges force nonadjacent marks in the middle diamond</title>
+<desc id="desc">Three disjoint copies of K4 minus one edge. The central missing pair is 2,3. Edges 2 to 4 and 3 to 8 are bridges. Each diamond must have exactly two adjacent marked vertices. The two bridge endpoints in the middle are nonadjacent.</desc>
+<rect width="1000" height="325" rx="14" fill="#f6f7f5"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#122f40">
+<text x="500" y="39" font-size="22" font-weight="700">Each diamond must mark the ends of one edge</text>
+<g fill="none" stroke="#355469" stroke-width="3.6" stroke-linejoin="round">
+<path d="M85 160 L176 84 L267 160 L176 236 Z M85 160 H267"/>
+<path d="M390 160 L500 84 L610 160 L500 236 Z M500 84 V236"/>
+<path d="M733 160 L824 84 L915 160 L824 236 Z M733 160 H915"/>
+<path d="M267 160 H390 M610 160 H733" stroke="#b83f24" stroke-width="6"/>
+</g>
+<g fill="white" stroke="#355469" stroke-width="3">
+<circle cx="85" cy="160" r="20"/><circle cx="176" cy="84" r="20"/><circle cx="176" cy="236" r="20"/>
+<circle cx="500" cy="84" r="20"/><circle cx="500" cy="236" r="20"/>
+<circle cx="915" cy="160" r="20"/><circle cx="824" cy="84" r="20"/><circle cx="824" cy="236" r="20"/>
+</g>
+<g fill="#b83f24" stroke="white" stroke-width="2">
+<circle cx="267" cy="160" r="22"/><circle cx="390" cy="160" r="22"/>
+<circle cx="610" cy="160" r="22"/><circle cx="733" cy="160" r="22"/>
+</g>
+<g font-size="19" font-weight="600">
+<text x="85" y="167">5</text><text x="176" y="91">6</text><text x="176" y="243">7</text>
+<text x="500" y="91">0</text><text x="500" y="243">1</text>
+<text x="915" y="167">9</text><text x="824" y="91">10</text><text x="824" y="243">11</text>
+<g fill="white"><text x="267" y="167">4</text><text x="390" y="167">2</text><text x="610" y="167">3</text><text x="733" y="167">8</text></g>
+</g>
+<text x="500" y="297" font-size="18" fill="#95321e">Both bridges force their endpoints to be marked. Vertices 2 and 3 have no edge.</text>
+</g>
+</svg>
